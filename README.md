@@ -1,4 +1,4 @@
-# 🔢 Discrete Mathematics (MA205A1)
+# 🔢 Discrete Mathematics 
 
 From-scratch C implementations of core discrete structures, counting principles, graph algorithms, and algebraic systems from **MA205A1: Discrete Mathematics**. No libraries, no shortcuts, just the math.
 
