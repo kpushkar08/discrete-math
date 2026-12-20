@@ -1,6 +1,6 @@
 # 🔢 Discrete Mathematics 
 
-From-scratch C implementations of core discrete structures, counting principles, graph algorithms, and algebraic systems from ** Discrete Mathematics**. No libraries, no shortcuts, just the math.
+From-scratch C implementations of core discrete structures, counting principles, graph algorithms, and algebraic systems from **Discrete Mathematics**. No libraries, no shortcuts, just the math.
 
 ## ✨ Why this project?
 Textbook proofs and definitions are easy to read and hard to internalize. Implementing relations, cyclic groups, Warshall's algorithm, counting principles, and graph checks in plain C turns abstract theory into testable, working code.
